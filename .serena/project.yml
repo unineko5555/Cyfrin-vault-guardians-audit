@@ -1,0 +1,17 @@
+project_name: vault-guardians-audit
+language: solidity
+description: "Vault Guardians ERC4626 vault management protocol audit project - analyzing guardian-managed vaults with Aave and Uniswap integrations"
+source_directories:
+  - src
+  - test
+  - script
+exclude_patterns:
+  - "*.git*"
+  - "node_modules"
+  - "lib"
+  - "out"
+  - "cache"
+  - ".DS_Store"
+additional_file_extensions:
+  - sol
+  - toml
